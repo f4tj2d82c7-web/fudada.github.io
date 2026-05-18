@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子健康证明核验</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .cert-card {
+            background-color: #fff;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border: 1px solid #e1e8ed;
+        }
+        .cert-header {
+            background-color: #1890ff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .status-banner {
+            background-color: #f6ffed;
+            border-bottom: 1px solid #b7eb8f;
+            color: #52c41a;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .cert-body {
+            padding: 20px;
+            position: relative;
+        }
+        .info-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .info-label {
+            color: #666;
+            display: inline-block;
+            width: 110px;
+        }
+        .info-value {
+            font-weight: 500;
+        }
+        .seal {
+            position: absolute;
+            right: 20px;
+            bottom: 40px;
+            width: 120px;
+            height: 120px;
+            border: 3px solid rgba(250, 84, 28, 0.8);
+            border-radius: 50%;
+            color: rgba(250, 84, 28, 0.8);
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            transform: rotate(-15deg);
+            pointer-events: none;
+        }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #999;
+            background-color: #fafafa;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cert-card">
+    <div class="cert-header">从业人员健康证明</div>
+    <div class="status-banner">✓ 系统核验：该健康证明真实有效</div>
+    
+    <div class="cert-body">
+        <div class="seal">台州市疾病预防<br>控制中心<br>★<br>体检专用章</div>
+
+        <div class="info-item"><span class="info-label">编&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;号：</span><span class="info-value">2605050699</span></div>
+        <div class="info-item"><span class="info-label">姓&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;名：</span><span class="info-value">傅睿鹏</span></div>
+        <div class="info-item"><span class="info-label">性&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;别：</span><span class="info-value">男</span></div>
+        <div class="info-item"><span class="info-label">从业类别：</span><span class="info-value">食品</span></div>
+        <div class="info-item"><span class="info-label">年&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;龄：</span><span class="info-value">30</span></div>
+        <div class="info-item"><span class="info-label">健康检查结论：</span><span class="info-value" style="color: #52c41a; font-weight: bold;">合格</span></div>
+        <div class="info-item"><span class="info-label">检查单位：</span><span class="info-value">台州市疾病预防控制中心</span></div>
+        <div class="info-item"><span class="info-label">有效期限：</span><span class="info-value" style="color: #f5222d;">2026-05-05 至 2027-05-04</span></div>
+    </div>
+    
+    <div class="footer">
+        官方卫生健康信息认证系统提供技术支持
+    </div>
+</div>
+
+</body>
+</html>
